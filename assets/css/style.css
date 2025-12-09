@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo-chefcito{
+   width: 30%;
+}
+.bg-azulito{
+    background-color: rgb(7, 25, 82);
+}
+body { 
+    background-color: rgb(5, 1, 119);
+}
+div img{
+    max-height: 500px;
+    width: 100%;
+}
+.container img{
+    height: 50%;
+}
+.btn{
+    display: block;
+    justify-content: center;
+}
+
